@@ -61,7 +61,7 @@ msgid "Invalid days. Must be between 0 and 7."
 msgstr "Neplatné dny. Musí být mezi 0 a 7."
 
 #: redbot/cogs/mod/kickban.py:131 redbot/cogs/mod/kickban.py:653
-msgid "I cannot let you do that. Self-harm is bad {}"
+msgid "You cannot ban yourself."
 msgstr ""
 
 #: redbot/cogs/mod/kickban.py:136 redbot/cogs/mod/kickban.py:341
@@ -97,8 +97,12 @@ msgstr ""
 msgid "User with ID {user_id} was upgraded from a temporary to a permanent ban."
 msgstr ""
 
-#: redbot/cogs/mod/kickban.py:219 redbot/cogs/mod/kickban.py:390
-msgid "Done. That felt good."
+#: redbot/cogs/mod/kickban.py:219
+msgid "User with ID {user_id} has been banned."
+msgstr ""
+
+#: redbot/cogs/mod/kickban.py:390
+msgid "User with ID {user_id} has been kicked."
 msgstr ""
 
 #: redbot/cogs/mod/kickban.py:221 redbot/cogs/mod/kickban.py:369
@@ -136,7 +140,7 @@ msgid "You must provide a reason for the kick."
 msgstr ""
 
 #: redbot/cogs/mod/kickban.py:334 redbot/cogs/mod/kickban.py:790
-msgid "I cannot let you do that. Self-harm is bad {emoji}"
+msgid "You cannot kick yourself."
 msgstr ""
 
 #: redbot/cogs/mod/kickban.py:356

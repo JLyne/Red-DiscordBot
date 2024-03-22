@@ -61,8 +61,8 @@ msgid "Invalid days. Must be between 0 and 7."
 msgstr "Geçersiz zaman. 1 ila 7 arasında olmalıdır."
 
 #: redbot/cogs/mod/kickban.py:131 redbot/cogs/mod/kickban.py:653
-msgid "I cannot let you do that. Self-harm is bad {}"
-msgstr "Bunu yapmana izin veremem. Kendine zarar vermek kötü bir şey. {}"
+msgid "You cannot ban yourself."
+msgstr "Kendinizi yasaklayamazsınız."
 
 #: redbot/cogs/mod/kickban.py:136 redbot/cogs/mod/kickban.py:341
 #: redbot/cogs/mod/kickban.py:659 redbot/cogs/mod/kickban.py:797
@@ -97,9 +97,13 @@ msgstr "{user_id} IDli kullanıcı zaten banlandı."
 msgid "User with ID {user_id} was upgraded from a temporary to a permanent ban."
 msgstr "{user_id} IDli kullanıcının banı geçiciden kalıcıya yükseltildi."
 
-#: redbot/cogs/mod/kickban.py:219 redbot/cogs/mod/kickban.py:390
-msgid "Done. That felt good."
+#: redbot/cogs/mod/kickban.py:219
+msgid "User with ID {user_id} has been banned."
 msgstr "Tamamdır. Bu iyi hissettirdi."
+
+#: redbot/cogs/mod/kickban.py:390
+msgid "User with ID {user_id} has been kicked."
+msgstr ""
 
 #: redbot/cogs/mod/kickban.py:221 redbot/cogs/mod/kickban.py:369
 msgid "I'm not allowed to do that."
@@ -136,8 +140,8 @@ msgid "You must provide a reason for the kick."
 msgstr ""
 
 #: redbot/cogs/mod/kickban.py:334 redbot/cogs/mod/kickban.py:790
-msgid "I cannot let you do that. Self-harm is bad {emoji}"
-msgstr "Bunu yapmana izin veremem. Kendine zarar vermek kötü bir şey. {}"
+msgid "You cannot kick yourself."
+msgstr "Kendini tekmeleyemezsin."
 
 #: redbot/cogs/mod/kickban.py:356
 msgid "You have been kicked from {guild}."

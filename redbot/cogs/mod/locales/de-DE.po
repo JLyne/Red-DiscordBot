@@ -61,8 +61,8 @@ msgid "Invalid days. Must be between 0 and 7."
 msgstr "Ungültige Anzahl an Tagen. Es muss eine Zahl zwischen 0 und 7 sein."
 
 #: redbot/cogs/mod/kickban.py:131 redbot/cogs/mod/kickban.py:653
-msgid "I cannot let you do that. Self-harm is bad {}"
-msgstr "Das kann ich dir leider nicht erlauben. Tu dir das selbst nicht an {}"
+msgid "You cannot ban yourself."
+msgstr "Du kannst dich nicht selbst verbieten."
 
 #: redbot/cogs/mod/kickban.py:136 redbot/cogs/mod/kickban.py:341
 #: redbot/cogs/mod/kickban.py:659 redbot/cogs/mod/kickban.py:797
@@ -97,9 +97,13 @@ msgstr "Benutzer mit der ID {user_id} ist schon gebannt."
 msgid "User with ID {user_id} was upgraded from a temporary to a permanent ban."
 msgstr "Der temporäre Ban für den Nutzer mit der ID {user_id} wurde in einen permanenten Ban umgewandelt."
 
-#: redbot/cogs/mod/kickban.py:219 redbot/cogs/mod/kickban.py:390
-msgid "Done. That felt good."
-msgstr "Erledigt. Das fühlte sich gut an."
+#: redbot/cogs/mod/kickban.py:219
+msgid "User with ID {user_id} has been banned."
+msgstr ""
+
+#: redbot/cogs/mod/kickban.py:390
+msgid "User with ID {user_id} has been kicked."
+msgstr ""
 
 #: redbot/cogs/mod/kickban.py:221 redbot/cogs/mod/kickban.py:369
 msgid "I'm not allowed to do that."
@@ -145,8 +149,8 @@ msgid "You must provide a reason for the kick."
 msgstr "Sie müssen einen Grund für den Kick angeben."
 
 #: redbot/cogs/mod/kickban.py:334 redbot/cogs/mod/kickban.py:790
-msgid "I cannot let you do that. Self-harm is bad {emoji}"
-msgstr "Ich kann dich das nicht tun lassen. Tu dir das selbst nicht an {emoji}"
+msgid "You cannot kick yourself."
+msgstr "Du kannst dich nicht selbst treten."
 
 #: redbot/cogs/mod/kickban.py:356
 msgid "You have been kicked from {guild}."

@@ -61,8 +61,8 @@ msgid "Invalid days. Must be between 0 and 7."
 msgstr "Hari-hari tidak sah. Harus antara 0 dan 7."
 
 #: redbot/cogs/mod/kickban.py:131 redbot/cogs/mod/kickban.py:653
-msgid "I cannot let you do that. Self-harm is bad {}"
-msgstr "Saya tidak dapat membiarkan Anda melakukan itu. Merugikan diri sendiri adalah buruk {}"
+msgid "You cannot ban yourself."
+msgstr "Anda tidak bisa melarang diri Anda sendiri."
 
 #: redbot/cogs/mod/kickban.py:136 redbot/cogs/mod/kickban.py:341
 #: redbot/cogs/mod/kickban.py:659 redbot/cogs/mod/kickban.py:797
@@ -97,9 +97,13 @@ msgstr ""
 msgid "User with ID {user_id} was upgraded from a temporary to a permanent ban."
 msgstr ""
 
-#: redbot/cogs/mod/kickban.py:219 redbot/cogs/mod/kickban.py:390
-msgid "Done. That felt good."
+#: redbot/cogs/mod/kickban.py:219
+msgid "User with ID {user_id} has been banned."
 msgstr "Selesai. Itu terasa baik."
+
+#: redbot/cogs/mod/kickban.py:390
+msgid "User with ID {user_id} has been kicked."
+msgstr ""
 
 #: redbot/cogs/mod/kickban.py:221 redbot/cogs/mod/kickban.py:369
 msgid "I'm not allowed to do that."
@@ -136,7 +140,7 @@ msgid "You must provide a reason for the kick."
 msgstr ""
 
 #: redbot/cogs/mod/kickban.py:334 redbot/cogs/mod/kickban.py:790
-msgid "I cannot let you do that. Self-harm is bad {emoji}"
+msgid "You cannot kick yourself."
 msgstr ""
 
 #: redbot/cogs/mod/kickban.py:356

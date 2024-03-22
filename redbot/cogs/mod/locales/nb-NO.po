@@ -61,8 +61,8 @@ msgid "Invalid days. Must be between 0 and 7."
 msgstr "Ugyldige dager. Må være mellom 0 og 7."
 
 #: redbot/cogs/mod/kickban.py:131 redbot/cogs/mod/kickban.py:653
-msgid "I cannot let you do that. Self-harm is bad {}"
-msgstr "Jeg kan ikke la deg gjøre det. Selvskade er dårlig {}"
+msgid "You cannot ban yourself."
+msgstr "Du kan ikke forby deg selv."
 
 #: redbot/cogs/mod/kickban.py:136 redbot/cogs/mod/kickban.py:341
 #: redbot/cogs/mod/kickban.py:659 redbot/cogs/mod/kickban.py:797
@@ -97,9 +97,13 @@ msgstr "Bruker med ID {user_id} er allerede utestengt."
 msgid "User with ID {user_id} was upgraded from a temporary to a permanent ban."
 msgstr "Brukeren med ID {user_id} ble oppgradert fra en midlertidig til et permanent forbud."
 
-#: redbot/cogs/mod/kickban.py:219 redbot/cogs/mod/kickban.py:390
-msgid "Done. That felt good."
+#: redbot/cogs/mod/kickban.py:219
+msgid "User with ID {user_id} has been banned."
 msgstr "Ferdig. Det følte seg bra."
+
+#: redbot/cogs/mod/kickban.py:390
+msgid "User with ID {user_id} has been kicked."
+msgstr ""
 
 #: redbot/cogs/mod/kickban.py:221 redbot/cogs/mod/kickban.py:369
 msgid "I'm not allowed to do that."
@@ -136,8 +140,8 @@ msgid "You must provide a reason for the kick."
 msgstr ""
 
 #: redbot/cogs/mod/kickban.py:334 redbot/cogs/mod/kickban.py:790
-msgid "I cannot let you do that. Self-harm is bad {emoji}"
-msgstr "Jeg kan ikke la deg gjøre det. Selvskade er dårlig {emoji}"
+msgid "You cannot kick yourself."
+msgstr "Du kan ikke sparke deg selv."
 
 #: redbot/cogs/mod/kickban.py:356
 msgid "You have been kicked from {guild}."
